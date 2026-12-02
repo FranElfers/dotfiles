@@ -2,7 +2,7 @@
   "env": {
     "CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY": "1"
   },
-  "model": "haiku",
+  "model": "opus",
   "enabledPlugins": {
     "ponytail@ponytail": false
   },
@@ -23,10 +23,33 @@
       "autoCompactWindow": 600000
     },
     "claude-sonnet-5-5": {
-      "effortLevel": "medium"
+      "effortLevel": "medium",
+      "autoCompactWindow": 600000
     },
     "claude-haiku-5-5": {
-      "effortLevel": "high"
+      "effortLevel": "high",
+      "autoCompactWindow": 600000
+    },
+    "claude-fable-5-2": {
+      "autoCompactWindow": 600000
+    },
+    "claude-fable-5-1": {
+      "autoCompactWindow": 600000
+    },
+    "claude-sonnet-5": {
+      "autoCompactWindow": 600000
+    },
+    "claude-opus-5": {
+      "autoCompactWindow": 600000
+    },
+    "claude-fable-5": {
+      "autoCompactWindow": 600000
+    },
+    "claude-opus-4-8": {
+      "autoCompactWindow": 600000
+    },
+    "claude-opus-4-7": {
+      "autoCompactWindow": 600000
     }
   },
   "awaySummaryEnabled": false,

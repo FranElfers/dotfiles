@@ -116,6 +116,7 @@
 .config/GIMP/
 .config/GitHub Desktop/
 .config/Half Games/HalfGrip/
+.config/LeadertyPlatform-*/
 .config/LeadertyPlatform/
 .config/Omacom/omacalc.conf
 .config/Omacom/omawrite.conf
@@ -132,6 +133,7 @@
 .config/btop/btop.conf
 .config/chromium-headless/
 .config/chromium/
+.config/cliamp/bookmarks_migrated
 .config/cliamp/cliamp.sock*
 .config/cliamp/config.toml
 .config/cliamp/history.toml
@@ -162,7 +164,9 @@
 .config/hypr/monitors.lua
 .config/hypr/scripts/workspace-float-toggle
 .config/ibus/
+.config/menus/applications-merged/
 .config/microsoft-edge*/
+.config/miopen/
 .config/mise/config.toml
 .config/mozilla/
 .config/nvim/
@@ -174,6 +178,7 @@
 .config/omarchy/branding/screensaver.txt
 .config/omarchy/defaults/agent
 .config/omarchy/hooks/theme-set*
+.config/omarchy/plugins/
 .config/omarchy/plugins/*bak*
 .config/omarchy/shell.json
 .config/omarchy/ussego.otoru.json
@@ -228,6 +233,7 @@
 .gemini/trustedFolders.json
 .hermes/skins/omarchy.yaml
 .llama-app/
+.local/bin/
 .local/bin/agy
 .local/bin/atmos
 .local/bin/llama
@@ -275,6 +281,7 @@
 .photon/automation/
 .pi/agent/themes/omarchy-system.json
 .pki/
+.pkuseg/
 .pulse-cookie
 .raea/bin/
 .raea/share/raea/

@@ -41,6 +41,7 @@ o.bind("PRINT", "Screenshot to clipboard", "omarchy capture screenshot smart cop
 -- ponytail: no monitor-layout check; delete the file if windows land off-screen.
 local geo_file = os.getenv("HOME") .. "/.local/state/omarchy/window-geometry.tsv"
 local geo = {}
+local geo_skip = { mpv = true } -- these keep their own size rules
 local geo_in = io.open(geo_file)
 for line in (geo_in and geo_in:lines() or function() end) do
   local c, x, y, w, h = line:match("^(.-)\t(%-?%d+)\t(%-?%d+)\t(%d+)\t(%d+)$")
@@ -49,6 +50,7 @@ end
 if geo_in then geo_in:close() end
 
 hl.on("window.open", function(w)
+  if geo_skip[w.class] then return end
   local g = geo[w.class]
   if g and w.floating then
     hl.dispatch(hl.dsp.window.resize({ x = g[3], y = g[4], exact = true, window = w }))
@@ -57,6 +59,7 @@ hl.on("window.open", function(w)
 end)
 
 hl.on("window.close", function(w)
+  if geo_skip[w.class] then return end
   if not (w.floating and w.class ~= "" and w.class:find("^[^\t\n]+$")) then return end
   geo[w.class] = { w.at.x, w.at.y, w.size.x, w.size.y }
   local out = io.open(geo_file, "w")

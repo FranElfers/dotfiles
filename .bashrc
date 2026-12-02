@@ -23,6 +23,7 @@ export NVM_DIR="$HOME/.config/nvm"
 export PATH="/home/fran/.local/bin:$PATH"
 export PATH=$HOME/./local/bin:$PATH
 alias zed='zeditor'
+alias c='claude'
 
 # yazi
 function y() {

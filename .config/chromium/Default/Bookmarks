@@ -1,11 +1,11 @@
 {
-   "checksum": "c3a6dad610fb88dc323ef0ff171dd922",
+   "checksum": "a2f53ec79313faa6be5dd3760573e99a",
    "roots": {
       "bookmark_bar": {
          "children": [ {
             "children": [ {
                "date_added": "13434589311175508",
-               "date_last_used": "13435904148011504",
+               "date_last_used": "13440567299742788",
                "guid": "eb1d02ae-f16f-4081-9e80-3bdca52d1225",
                "id": "27",
                "meta_info": {
@@ -68,7 +68,7 @@
             "url": "https://gemini.google.com/app"
          }, {
             "date_added": "13432916193516911",
-            "date_last_used": "13440259774303056",
+            "date_last_used": "13440563998619968",
             "guid": "1b80459f-e2b1-426d-b495-15fd790dbcf2",
             "id": "9",
             "meta_info": {
@@ -79,7 +79,7 @@
             "url": "https://mail.google.com/mail/u/0/#inbox"
          }, {
             "date_added": "13433136435832497",
-            "date_last_used": "13440260495881467",
+            "date_last_used": "13440661662522328",
             "guid": "ffdf63e7-9ffa-4f3c-874b-df41e3141e0f",
             "id": "11",
             "meta_info": {
@@ -90,7 +90,7 @@
             "url": "https://github.com/franelfers"
          }, {
             "date_added": "13433229951100580",
-            "date_last_used": "13439885816342198",
+            "date_last_used": "13440561489955403",
             "guid": "e4ba2a86-4d71-45f4-a7e3-bdbcd7f06ce4",
             "id": "13",
             "meta_info": {
@@ -224,7 +224,7 @@
             } ],
             "date_added": "13434342154895697",
             "date_last_used": "0",
-            "date_modified": "13440276851554312",
+            "date_modified": "13440567338954926",
             "guid": "d0936320-f936-4d51-a4c9-4753eba0b032",
             "id": "24",
             "name": "Repos",
@@ -232,7 +232,7 @@
          }, {
             "children": [ {
                "date_added": "13435305475673859",
-               "date_last_used": "13435708862496915",
+               "date_last_used": "13440486656538010",
                "guid": "cda9be1c-c007-420a-962a-b2810d8dcd34",
                "id": "34",
                "meta_info": {
@@ -271,10 +271,21 @@
             "id": "35",
             "name": "Syncthing",
             "type": "folder"
+         }, {
+            "date_added": "13440567338954926",
+            "date_last_used": "0",
+            "guid": "40348450-e93f-4b6a-b670-ab3f140e3159",
+            "id": "47",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Macbook",
+            "type": "url",
+            "url": "https://app.notion.com/p/franciscoelfers/Comprando-Macbook-429f5c231fd480ea8064c88700515dc8"
          } ],
          "date_added": "13432850148791378",
          "date_last_used": "0",
-         "date_modified": "13440209713346064",
+         "date_modified": "13440567342312762",
          "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
          "id": "1",
          "name": "Bookmarks bar",

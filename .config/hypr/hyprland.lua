@@ -27,3 +27,6 @@ require("default.hypr.toggles")
 
 -- Add any other personal Hyprland configuration below.
 -- o.window("qemu", { workspace = "5" })
+
+-- mpv abre siempre al 80% del monitor, centrado.
+o.window("mpv", { size = { "(monitor_w*0.8)", "(monitor_h*0.8)" }, center = true })

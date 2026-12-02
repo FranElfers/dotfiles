@@ -5,6 +5,7 @@
     "layout": {
       "center": [
         {
+          "id": "tornikegomareli.spaces",
           "activeClick": "none",
           "activeStyle": "accent",
           "animationSpeed": "normal",
@@ -16,10 +17,9 @@
           "hideEmpty": true,
           "iconSize": 16,
           "iconStyle": "color",
-          "id": "tornikegomareli.spaces",
           "labelStyle": "none",
           "maxIcons": 8,
-          "persistentWorkspaces": 5,
+          "persistentWorkspaces": 4,
           "showApps": "all",
           "showIcons": true
         }
@@ -42,9 +42,6 @@
         },
         {
           "id": "omarchy.weather"
-        },
-        {
-          "id": "omarchy-philips-hue"
         },
         {
           "id": "io.github.bscott.cliamp"
@@ -109,10 +106,24 @@
     },
     "position": "bottom"
   },
-  "cloneSourceRestores": ["io.github.sirjul1337.lock-explorer"],
-  "disabledPlugins": ["omarchy.lock"],
+  "cloneSourceRestores": [
+    "io.github.sirjul1337.lock-explorer"
+  ],
+  "disabledPlugins": [
+    "omarchy.lock"
+  ],
   "dock": {
     "autohide": true,
+    "pinned": [
+      "org.gnome.Nautilus",
+      "chromium",
+      "foot",
+      "omacalc",
+      "omawrite",
+      "dev.zed.Zed",
+      "X",
+      "YouTube"
+    ],
     "position": "bottom"
   },
   "idle": {

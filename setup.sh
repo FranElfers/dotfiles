@@ -31,7 +31,7 @@ update_omarchy() {
 
 install_packages_pacman() {
     omarchy pkg add nano yazi github-cli zed fuse2 webkit2gtk-4.1 webkitgtk-6.0 uv syncthing flatpak
-    omarchy pkg drop obsidian herdr lazygit libreoffice-fresh omarchy-hyprland-titlebars
+    omarchy pkg drop obsidian herdr lazygit libreoffice-fresh omarchy-hyprland-titlebars hype fantasi flowtunes
 }
 
 install_packages_aur() {

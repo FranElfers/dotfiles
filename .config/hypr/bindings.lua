@@ -32,8 +32,8 @@
 o.bind("SUPER + F1", "Zed", "zeditor")
 
 -- Rebind PRINT to copy screenshot to clipboard without saving to disk
-hl.unbind("PRINT")
-o.bind("PRINT", "Screenshot to clipboard", "omarchy capture screenshot smart copy")
+--hl.unbind("PRINT")
+--o.bind("PRINT", "Screenshot to clipboard", "omarchy capture screenshot smart copy")
 
 
 -- Per-app geometry of floating windows, remembered across closes.

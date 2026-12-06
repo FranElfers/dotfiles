@@ -1,3 +1,4 @@
+**/skills/omarchy*
 **/skills/omarchy-app
 **NativeMessagingHosts/
 *.backup*
@@ -17,6 +18,7 @@
 *pycache*
 *voxtype*
 .XCompose
+.android/adb*
 .antigravity-ide/extensions/
 .assistant_history
 .bash_history
@@ -96,6 +98,7 @@
 .config/Claude/Local*
 .config/Claude/Network Persistent State
 .config/Claude/Session Storage/
+.config/Claude/Shared Dictionary/db
 .config/Claude/Singleton*
 .config/Claude/TransportSecurity
 .config/Claude/WebStorage/QuotaManager
@@ -140,6 +143,7 @@
 .config/cliamp/playlists/radio-stations.toml
 .config/cliamp/resume.json
 .config/cliamp/spotify_credentials.json
+.config/containers/systemd/
 .config/dconf/user
 .config/fastfetch/config.jsonc
 .config/fcitx*/
@@ -173,6 +177,7 @@
 .config/obsidian/
 .config/omacom/
 .config/omarchy/*.json*.lock
+.config/omarchy/agent-local/key
 .config/omarchy/audio-preferences.json
 .config/omarchy/branding/about.txt
 .config/omarchy/branding/screensaver.txt
@@ -244,26 +249,34 @@
 .local/state/fastpotify/
 .local/state/gh/device-id
 .local/state/herdr/
+.local/state/hype/recovery/
 .local/state/kdenlivestaterc
 .local/state/lesshst
 .local/state/mise/
 .local/state/nvim/
 .local/state/okomart/
+.local/state/omarchy/agent-accounts/bin/
+.local/state/omarchy/agent-local/
 .local/state/omarchy/agents/usage/
 .local/state/omarchy/background-intro.session-id
 .local/state/omarchy/current/
+.local/state/omarchy/done/
 .local/state/omarchy/floating-workspaces/
 .local/state/omarchy/indicators/stay-awake
 .local/state/omarchy/local-ai/outdated.json
 .local/state/omarchy/migrations/
+.local/state/omarchy/monitors/
 .local/state/omarchy/notifications/
 .local/state/omarchy/powerprofiles/battery
 .local/state/omarchy/theme-backgrounds/
+.local/state/omarchy/toggles/hypr/
 .local/state/omarchy/window-geometry.tsv
 .local/state/omarchy/windows/about.fit
 .local/state/omarchy/workspace-layout-notification
+.local/state/omarchy/workspace-layouts/
 .local/state/omarchy/workspace-layouts/1.lua
 .local/state/omarchy/workspace-layouts/2.lua
+.local/state/omaview/positions.json
 .local/state/opencode/
 .local/state/pnpm/pnpm-state.json
 .local/state/raea/raea/

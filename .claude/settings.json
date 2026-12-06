@@ -1,6 +1,13 @@
 {
   "env": {
-    "CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY": "1"
+    "CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY": "1",
+    "CLAUDE_CODE_PLUGIN_DIRS": "/home/fran/Projects/streamdeck/claude-mod"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(ssh minipc:*)"
+    ],
+    "defaultMode": "auto"
   },
   "model": "opus",
   "enabledPlugins": {
@@ -19,7 +26,7 @@
   "spinnerTipsEnabled": false,
   "modelSettings": {
     "claude-opus-5-5": {
-      "effortLevel": "medium",
+      "effortLevel": "low",
       "autoCompactWindow": 600000
     },
     "claude-sonnet-5-5": {
@@ -27,7 +34,7 @@
       "autoCompactWindow": 600000
     },
     "claude-haiku-5-5": {
-      "effortLevel": "high",
+      "effortLevel": "medium",
       "autoCompactWindow": 600000
     },
     "claude-fable-5-2": {

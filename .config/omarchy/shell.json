@@ -5,7 +5,6 @@
     "layout": {
       "center": [
         {
-          "id": "tornikegomareli.spaces",
           "activeClick": "none",
           "activeStyle": "accent",
           "animationSpeed": "normal",
@@ -17,6 +16,7 @@
           "hideEmpty": true,
           "iconSize": 16,
           "iconStyle": "color",
+          "id": "tornikegomareli.spaces",
           "labelStyle": "none",
           "maxIcons": 8,
           "persistentWorkspaces": 4,
@@ -70,6 +70,9 @@
           "id": "omarchy.network"
         },
         {
+          "id": "omarchy.mv7plus"
+        },
+        {
           "id": "omarchy.audio"
         },
         {
@@ -93,11 +96,8 @@
       ],
       "tray": [
         {
-          "enabled": false,
           "id": "gigasolo.omavoice",
-          "preset": "podcast",
-          "previousAudioSource": "alsa_input.usb-Generic_USB_Audio-00.analog-stereo",
-          "setDefaultSource": true
+          "previousAudioSource": "alsa_input.usb-Generic_USB_Audio-00.analog-stereo"
         },
         {
           "id": "ussego.otoru"
@@ -115,7 +115,7 @@
   "dock": {
     "autohide": true,
     "pinned": [
-      "org.gnome.Nautilus",
+      "folio",
       "chromium",
       "foot",
       "omacalc",
@@ -124,7 +124,7 @@
       "X",
       "YouTube"
     ],
-    "position": "bottom"
+    "position": "right"
   },
   "idle": {
     "lock": 1800,

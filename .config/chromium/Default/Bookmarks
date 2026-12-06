@@ -1,5 +1,5 @@
 {
-   "checksum": "a2f53ec79313faa6be5dd3760573e99a",
+   "checksum": "332f15b9bfe7eb57e4a476e8a3af70a5",
    "roots": {
       "bookmark_bar": {
          "children": [ {
@@ -16,7 +16,7 @@
                "url": "https://app.notion.com/p/franciscoelfers/Start-b840beaf0a9e47da8c50e10d41218a2a"
             }, {
                "date_added": "13434006025121498",
-               "date_last_used": "13439150606160165",
+               "date_last_used": "13440978912200609",
                "guid": "d6b0b167-1a6b-4694-86c3-0ae1c42705c8",
                "id": "15",
                "meta_info": {
@@ -27,7 +27,7 @@
                "url": "https://app.notion.com/p/franciscoelfers/Inform-tica-30d9ebc5cca14b259a48cbd50e59193e"
             }, {
                "date_added": "13434006105826185",
-               "date_last_used": "13440261120007655",
+               "date_last_used": "13440986359236451",
                "guid": "8ed6c5d6-30bf-4bea-b31f-3f0ae1fab042",
                "id": "16",
                "meta_info": {
@@ -36,17 +36,28 @@
                "name": "IA",
                "type": "url",
                "url": "https://app.notion.com/p/franciscoelfers/IA-3adf5c231fd480858abffd7d9140b92c"
+            }, {
+               "date_added": "13440693046060391",
+               "date_last_used": "0",
+               "guid": "bf11fe29-e6cb-4f8f-bce4-1cb9300a9934",
+               "id": "49",
+               "meta_info": {
+                  "power_bookmark_meta": ""
+               },
+               "name": "Skills",
+               "type": "url",
+               "url": "https://app.notion.com/p/franciscoelfers/Skills-Prompts-3b4f5c231fd4802ab72fe4cfe61a5bf0"
             } ],
             "date_added": "13434006148543807",
             "date_last_used": "0",
-            "date_modified": "13435198623604595",
+            "date_modified": "13440738836176993",
             "guid": "c0935f98-d069-4204-a7c5-aa6803e37378",
             "id": "17",
             "name": "Notion",
             "type": "folder"
          }, {
             "date_added": "13435370548289633",
-            "date_last_used": "13439279399462990",
+            "date_last_used": "13440915140042483",
             "guid": "8ecc33fe-d716-4a52-8035-50639cb32012",
             "id": "37",
             "meta_info": {
@@ -57,7 +68,7 @@
             "url": "https://x.com/i/history"
          }, {
             "date_added": "13432882958956495",
-            "date_last_used": "13440275998650920",
+            "date_last_used": "13440692988795446",
             "guid": "5593b2bf-13d7-4136-a763-6471754dc8f2",
             "id": "7",
             "meta_info": {
@@ -68,7 +79,7 @@
             "url": "https://gemini.google.com/app"
          }, {
             "date_added": "13432916193516911",
-            "date_last_used": "13440563998619968",
+            "date_last_used": "13440914957848283",
             "guid": "1b80459f-e2b1-426d-b495-15fd790dbcf2",
             "id": "9",
             "meta_info": {
@@ -79,7 +90,7 @@
             "url": "https://mail.google.com/mail/u/0/#inbox"
          }, {
             "date_added": "13433136435832497",
-            "date_last_used": "13440661662522328",
+            "date_last_used": "13440968724921275",
             "guid": "ffdf63e7-9ffa-4f3c-874b-df41e3141e0f",
             "id": "11",
             "meta_info": {
@@ -90,7 +101,7 @@
             "url": "https://github.com/franelfers"
          }, {
             "date_added": "13433229951100580",
-            "date_last_used": "13440561489955403",
+            "date_last_used": "13440987059705758",
             "guid": "e4ba2a86-4d71-45f4-a7e3-bdbcd7f06ce4",
             "id": "13",
             "meta_info": {
@@ -168,7 +179,7 @@
                "url": "https://github.com/vladkens/twscrape"
             }, {
                "date_added": "13440209713346064",
-               "date_last_used": "13440258277608657",
+               "date_last_used": "13440912050380151",
                "guid": "af14c754-f2a9-4c34-859e-797d582a76a6",
                "id": "39",
                "meta_info": {
@@ -190,7 +201,7 @@
                "url": "https://github.com/obra/superpowers"
             }, {
                "date_added": "13440258239663700",
-               "date_last_used": "13440260785660702",
+               "date_last_used": "13440978783821812",
                "guid": "d7146423-0993-4748-9c97-a7e555d0bcb0",
                "id": "42",
                "meta_info": {
@@ -282,10 +293,21 @@
             "name": "Macbook",
             "type": "url",
             "url": "https://app.notion.com/p/franciscoelfers/Comprando-Macbook-429f5c231fd480ea8064c88700515dc8"
+         }, {
+            "date_added": "13440738836176993",
+            "date_last_used": "13440913398716543",
+            "guid": "958f9b68-e180-4218-9367-c5fdaf105664",
+            "id": "51",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "cctv",
+            "type": "url",
+            "url": "http://192.168.1.3:8080/"
          } ],
          "date_added": "13432850148791378",
          "date_last_used": "0",
-         "date_modified": "13440567342312762",
+         "date_modified": "13440738844455007",
          "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
          "id": "1",
          "name": "Bookmarks bar",
